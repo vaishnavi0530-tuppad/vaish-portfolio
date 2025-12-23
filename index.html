@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi Yuvraj Tuppad - Portfolio</title>
+    <style>
+        /* Global Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #FFDAB9, #FFFACD); /* Warm peach to light yellow gradient */
+            color: #333;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            color: #FF7F7F; /* Soft coral */
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        p {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            border-radius: 15px; /* Attractive rounded shapes */
+            background: rgba(255, 255, 255, 0.8); /* Semi-transparent white for cozy overlay */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Navbar */
+        nav {
+            background: #FF7F7F; /* Soft coral */
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        nav li {
+            margin: 0 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 15px;
+            border-radius: 20px; /* Rounded buttons */
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #98FB98; /* Muted green */
+        }
+
+        /* Home Section */
+        #home {
+            text-align: center;
+            padding-top: 120px; /* Account for fixed navbar */
+        }
+        #home img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%; /* Big circle shape */
+            border: 5px solid #FF7F7F;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Skills Section */
+        .skill {
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+        }
+        .skill-bar {
+            background: #FFDAB9;
+            border-radius: 10px;
+            height: 20px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .skill-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #FF7F7F, #98FB98);
+            border-radius: 10px;
+            transition: width 1s ease;
+        }
+
+        /* Projects and Certificates */
+        .item {
+            background: #FFFACD;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        /* Contact Form */
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #FFDAB9;
+            border-radius: 10px;
+            background: #FFFACD;
+        }
+        button {
+            background: #FF7F7F;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #98FB98;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav li {
+                margin: 5px 0;
+            }
+            section {
+                padding: 40px 10px;
+            }
+            #home img {
+                width: 150px;
+                height: 150px;
+            }
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="container">
+            <img src="https://raw.githubusercontent.com/vaishnavi0530-tuppad/profile-picture/refs/heads/main/profile%20pic.jpeg" alt="Vaishnavi Yuvraj Tuppad"> <!-- Replace with your image URL -->
+            <h1>Vaishnavi Yuvraj Tuppad</h1>
+            <p>Electronics and Computer Engineering Student at Walchand Institute of Technology</p>
+            <p>Welcome to my personal portfolio! I'm passionate about technology and eager to showcase my skills and projects.</p>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hi, I'm Vaishnavi Yuvraj Tuppad, an Electronics and Computer Engineering student at Walchand Institute of Technology.I have strong interest in tecgnology and software development.I have hands-on skills in C Programming, HTML, and CSS,and I enjoy creating simple, clean, and user-friendly web projects. I am continously learning new concepts, improving my coding skills, and exploring new technologies to grow as a developer while building a strong technical foundation.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skill">
+            <h3>C Programming</h3>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width: 80%;"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <h3>HTML & CSS</h3>
+            <div class="skill-bar">
+                <div class="skill-fill" style="width: 90%;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="item">
+                <h3>Project 1: Restaurant Website (Static)</h3>
+                <p>This Project is a static restaurant website designed using HTML and CSS. It includes well-structured pages such as Home, Menu, About Us, and Contact, showcasing the restaurants details  food items, and ambiance. HTML is used to create the content structure, while CSS is used for styling, layout, colors, and responsiveness.</p> 
+            <div class="item">
+                <h3>Project 2: Personal Portfolio Website</h3>
+                <p>This project is a personal portfolio website designed to showcase my profile, skills, projects,and contact information. It is built using HTML and CSS The website serves as a professional online presence to highlight my work and technical skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <h2>Certificates</h2>
+        <div class="grid">
+            <div class="item">
+                <h3>C Programming Certification</h3>
+                <p>Completed a course on C programming fundamentals from Intellise IT Coding Institute.</p>
+            </div>
+            <div class="item">
+                <h3>Web Development Basics</h3>
+                <p>Certificate for HTML and CSS skills from Intellise IT Coding Institute.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <p style="margin-top: 20px;">Email: vaishnavit0530@gmail.com | Phone: +91-9022234748</p> <!-- Replace with your actual email and phone -->
+    </section>
+</body>
+</html>
